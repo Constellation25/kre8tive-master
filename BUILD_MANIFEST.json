@@ -1,0 +1,11 @@
+{
+  "node": "kre8tive-master",
+  "repo": "Constellation25/kre8tive-master",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/kre8tive-master_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 2,
+  "ts": "2026-12-16T12:58:17Z"
+}
